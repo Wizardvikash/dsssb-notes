@@ -333,6 +333,128 @@ nav button.on{background:var(--ink);color:var(--bg)}
   border:2px solid #3a2703;border-radius:12px;padding:11px 16px;font-size:15.5px;
   font-weight:700;text-decoration:none;box-shadow:3px 3px 0 rgba(58,39,3,.3)}
 .given-note{color:var(--muted);font-size:14.5px;margin:0 0 14px;line-height:1.55}
+
+/* ---- Purane paper ---- */
+nav .in{grid-template-columns:repeat(5,1fr);max-width:680px}
+nav button{font-size:12.5px;padding:7px 2px 8px}
+.paper-entry{background:var(--teal-dark);color:#fff;border-radius:8px 18px 18px 8px;
+  padding:18px;margin:16px 0 6px;box-shadow:var(--shadow)}
+.paper-entry h3{margin:0 0 5px;font-size:21px;font-weight:800}
+.paper-entry p{margin:0 0 13px;font-size:15px;line-height:1.55;opacity:.96}
+.paper-entry button{background:var(--amber);color:#3a2703;border:2px solid #3a2703;
+  border-radius:12px;padding:12px 18px;font-size:16px;font-weight:800;width:100%}
+@media (prefers-color-scheme: dark){.paper-entry{background:#123c30}}
+.timer-card{background:var(--card);border:2px solid var(--ink);border-radius:18px;
+  padding:18px;margin-bottom:18px;box-shadow:var(--shadow);text-align:center}
+@media (prefers-color-scheme: dark){.timer-card{border-color:var(--line)}}
+.timer-card .clock{font-family:"Baloo 2","Hind",sans-serif;font-size:52px;font-weight:800;
+  line-height:1.05;letter-spacing:.02em}
+.timer-card p{margin:4px 0 14px;color:var(--muted);font-size:14.5px}
+.timer-btns{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px}
+.timer-btns button{border-radius:12px;padding:12px 6px;font-size:15.5px;font-weight:800;border:2px solid var(--line);
+  background:var(--card);color:var(--ink)}
+.timer-btns .go{background:var(--teal);border-color:var(--teal);color:#fff}
+@media (prefers-color-scheme: dark){.timer-btns .go{color:#06231a}}
+.papergrid{display:grid;gap:12px;margin-bottom:14px}
+@media (min-width:760px){.papergrid{grid-template-columns:repeat(3,1fr)}}
+.papercard{background:var(--card);border:1.5px solid var(--line);border-top:10px solid var(--teal);
+  border-radius:8px 16px 16px 16px;padding:16px;box-shadow:var(--shadow);
+  display:flex;flex-direction:column}
+.papercard .shift{display:inline-block;align-self:flex-start;border:2px solid var(--rose);
+  color:var(--rose);border-radius:6px;padding:1px 9px;font-weight:800;font-size:12.5px;
+  letter-spacing:.05em;transform:rotate(-1.5deg);margin-bottom:9px}
+.papercard h3{margin:0;font-size:19px;font-weight:800;line-height:1.3}
+.papercard .meta{color:var(--muted);font-weight:700;font-size:13.5px;margin:4px 0 8px}
+.papercard p{margin:0 0 14px;font-size:15px;line-height:1.55;color:var(--muted)}
+.papercard p b{color:var(--ink)}
+.paperbtn{display:block;text-align:center;background:var(--amber);color:#3a2703;
+  border:2px solid #3a2703;border-radius:12px;padding:12px 10px;font-size:15.5px;
+  font-weight:800;text-decoration:none;margin-top:auto;box-shadow:3px 3px 0 rgba(58,39,3,.3)}
+.paperbtn + .paperbtn{margin-top:9px;background:var(--card);color:var(--ink);
+  border-color:var(--line);box-shadow:none}
+.paperrow{display:flex;align-items:center;gap:12px;background:var(--card);
+  border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:9px}
+.paperrow .pt{flex:1;min-width:0}
+.paperrow .pt b{font-size:16px;line-height:1.35;display:block}
+.paperrow .pt span{color:var(--muted);font-size:13px}
+.paperrow a{flex:none;background:var(--ink);color:var(--bg);border-radius:999px;
+  padding:10px 16px;font-size:14.5px;font-weight:800;text-decoration:none}
+.calc{background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.calc label{font-size:14.5px;font-weight:700;display:block}
+.calc input{width:100%;margin-top:6px;padding:12px;border:2px solid var(--line);
+  border-radius:12px;background:var(--bg);color:var(--ink);font-size:18px;
+  font-family:inherit;font-weight:700;min-height:52px}
+.calc-result{margin-top:14px;background:var(--amber-soft);border-radius:12px;
+  padding:13px 15px;font-size:16.5px;line-height:1.55}
+.calc-result b{font-size:21px}
+.src-note{color:var(--muted);font-size:13.5px;line-height:1.6;margin-top:14px}
+.src-note a{color:var(--teal);font-weight:700}
+
+/* ---- Paper ke do alag option: Paper Quiz + Subject-wise PDF ---- */
+.paper-entry .entry-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.paper-entry .entry-btns button{width:auto;padding:13px 8px;font-size:15.5px;line-height:1.3}
+.paper-entry .entry-btns .alt{background:#fff;color:var(--teal-dark);border-color:#fff}
+.optgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 18px}
+.optcard{border-radius:8px 18px 18px 8px;padding:16px 14px;text-align:left;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:4px;min-height:158px}
+.optcard b{font-size:19px;line-height:1.25;font-family:"Baloo 2","Hind",sans-serif}
+.optcard span{font-size:13.5px;line-height:1.45}
+.optcard .go{margin-top:auto;font-weight:800;font-size:15px;padding-top:10px}
+.optcard.quiz{background:var(--amber);color:#3a2703;border:2px solid #3a2703}
+.optcard.pdf{background:var(--teal-dark);color:#fff;border:2px solid var(--teal-dark)}
+@media (prefers-color-scheme:dark){.optcard.pdf{background:#123c30;border-color:#123c30}}
+.optcard:active{transform:scale(.98)}
+#paperSubjDetail{display:none}
+#paperSubjDetail.on{display:block}
+#paperSubjGrid.hide{display:none}
+.pq-choices{display:grid;gap:12px;margin-bottom:14px}
+@media (min-width:760px){.pq-choices{grid-template-columns:1fr 1fr}}
+.pqchoice{background:var(--card);border:2px solid var(--line);border-radius:16px;
+  padding:16px;text-align:left;color:var(--ink);box-shadow:var(--shadow)}
+.pqchoice.on{border-color:var(--ink);background:var(--amber-soft)}
+@media (prefers-color-scheme:dark){.pqchoice.on{border-color:var(--amber)}}
+.pqchoice b{font-size:20px;display:block;font-family:"Baloo 2","Hind",sans-serif}
+.pqchoice span{color:var(--muted);font-size:14px;line-height:1.5;display:block;margin-top:3px}
+.pq-start{width:100%;background:var(--amber);color:#3a2703;border:2px solid #3a2703;
+  border-radius:14px;padding:16px;font-size:17.5px;font-weight:800;
+  box-shadow:4px 4px 0 rgba(58,39,3,.3)}
+.pq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;
+  margin-bottom:10px;font-weight:800;font-size:15px}
+.pq-clock{font-family:"Baloo 2","Hind",sans-serif;font-size:24px;font-weight:800;
+  background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:3px 14px}
+@media (prefers-color-scheme:dark){.pq-clock{border-color:var(--line)}}
+.pq-clock.low{color:var(--red);border-color:var(--red)}
+.pqbar{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin-bottom:14px}
+.pqbar i{display:block;height:100%;background:var(--teal);border-radius:999px;transition:width .25s}
+.opt.picked{border-color:var(--teal);background:rgba(11,110,79,.12)}
+.opt.picked .ltr{background:var(--teal);border-color:var(--teal);color:#fff}
+.pqnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.pqnav button{border-radius:14px;padding:14px 8px;font-size:16px;font-weight:800;
+  border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.pqnav button:disabled{opacity:.4}
+.pqnav .nextq{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pq-submit{width:100%;margin-top:10px;background:var(--rose);color:#fff;border:none;
+  border-radius:14px;padding:15px;font-size:16.5px;font-weight:800}
+.pq-warn{display:none;margin-top:10px;background:var(--amber-soft);border-radius:12px;
+  padding:12px 14px;font-size:15px;line-height:1.5}
+.pq-warn.on{display:block}
+.result-big{background:var(--card);border:2px solid var(--ink);border-radius:18px;
+  padding:20px 16px;text-align:center;box-shadow:var(--shadow);margin-bottom:14px}
+@media (prefers-color-scheme:dark){.result-big{border-color:var(--line)}}
+.result-big b{font-family:"Baloo 2","Hind",sans-serif;font-size:52px;line-height:1.05;display:block}
+.result-big span{color:var(--muted);font-weight:700;font-size:14.5px}
+.review-item{background:var(--card);border:1.5px solid var(--line);border-radius:14px;
+  padding:14px 15px;margin-bottom:10px}
+.review-item .rq{font-weight:700;font-size:16px;line-height:1.5;margin:0 0 8px}
+.review-item p{margin:4px 0;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.review-item p b{color:var(--ink)}
+.review-item .tag{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;
+  padding:2px 10px;margin-bottom:7px}
+.review-item .tag.ok{background:rgba(23,138,76,.16);color:var(--green)}
+.review-item .tag.no{background:rgba(217,45,32,.12);color:var(--red)}
+.review-item .tag.skip{background:var(--amber-soft);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -346,7 +468,7 @@ nav button.on{background:var(--ink);color:var(--bg)}
           <span class="hi">विशेष शिक्षक · प्राथमिक</span>
         </div>
         <h1>DSSSB <span class="hl">Special Educator</span> PRT</h1>
-        <p>Vikash, ye <b>15 din ke plan</b> ke hisaab se hai — <b>21 December se 4 January</b> tak padhai, <b>5 January</b> ko exam. Ab tak diye gaye saare notes (<b>Sample + Din 1–7</b>) bhi isi app mein daal diye hain.</p>
+        <p>Vikash, exam <b>15 January</b> ko hai — ye <b>25 din ke plan</b> ke hisaab se hai, <b>21 December se 14 January</b> tak padhai. Ab tak diye gaye saare notes (<b>Sample + Din 1–7</b>) aur <b>purane paper</b> bhi isi app mein daal diye hain.</p>
         <div class="hero-row">
           <div class="stat"><b>200</b><span>sawal · 200 marks</span></div>
           <div class="stat"><b>2 ghante</b><span>ek sawal = 36 second</span></div>
@@ -356,7 +478,7 @@ nav button.on{background:var(--ink);color:var(--bg)}
       </div>
       <div class="ticket-stub">
         <div class="count"><b id="daysLeft">–</b><span id="daysLabel">din bache hain</span></div>
-        <div class="stub-date">Exam<br>5 January 2027</div>
+        <div class="stub-date">Exam<br>15 January 2027<br>Shukravaar</div>
       </div>
     </div>
   </div>
@@ -371,14 +493,15 @@ nav button.on{background:var(--ink);color:var(--bg)}
     <h2>Pure Notes — starting se</h2>
     <p class="sub">Kuch nahi aata ho tab bhi yahi se shuru karo. Subject par click karo, uske chapter khulenge. Chapter par click karo, poora notes khulega. Part B (Special Education) pure <b>100 marks</b> ka hai, isliye sabse zyada samay wahi do.</p>
     <div class="roadmap">
-      <h3>15 din ka plan — 21 December se 4 January</h3>
+      <h3>25 din ka plan — 21 December se 14 January</h3>
       <ol>
         <li><b>Din 1–7 (21–27 Dec):</b> Special Education ke notes diye ja chuke hain — Sample aur Din 1–7 ke pure notes neeche app mein hain, inhe dohrao.</li>
         <li><b>Din 8 (28 Dec):</b> Hindi vyakaran. <b>Din 9 (29 Dec):</b> English grammar.</li>
         <li><b>Din 10 (30 Dec):</b> Maths shortcuts. <b>Din 11 (31 Dec):</b> Reasoning.</li>
         <li><b>Din 12 (1 Jan):</b> GK — Samvidhan aur Delhi GK.</li>
-        <li><b>Din 13–15 (2–4 Jan):</b> Mixed practice, full revision aur halki revision.</li>
-        <li><b>5 January:</b> Exam ka din. Poora date-wala plan neeche Plan wale hisse mein hai.</li>
+        <li><b>Din 13–15 (2–4 Jan):</b> Mixed practice aur full revision.</li>
+        <li><b>Din 16–25 (5–14 Jan):</b> Extra 10 din — purane paper timer ke saath, har subject ka dusra revision round, aakhri din halki revision.</li>
+        <li><b>15 January (Shukravaar):</b> Exam ka din. Poora date-wala plan neeche Plan wale hisse mein hai.</li>
       </ol>
       <button class="startbtn" id="startBtn">Diye gaye notes kholo →</button>
     </div>
@@ -388,6 +511,14 @@ nav button.on{background:var(--ink);color:var(--bg)}
       <p class="given-note">Jo notes roz subah diye gaye the, wo sab yahan daal diye hain. Kisi par bhi click karo, pura notes khulega — MCQ aur unke jawab ke saath. Andar usi din ka <b>PDF</b> bhi milega.</p>
       <div id="givenList"></div>
       <div class="day today" id="todayCard"></div>
+      <div class="paper-entry">
+        <h3>Purane paper bhi aa gaye</h3>
+        <p>PRT Special Educator ke teeno paper — <b>17 October 2021, Shift 1, 2 aur 3</b> — answer key ke saath. Do alag option hain: app mein hi <b>Paper Quiz</b> lagao, ya <b>subject-wise paper PDF</b> jawab ke saath dekho.</p>
+        <div class="entry-btns">
+          <button id="homePaperQuizBtn">Paper Quiz lagao →</button>
+          <button class="alt" id="homeSubjPdfBtn">Subject-wise PDF, jawab saath →</button>
+        </div>
+      </div>
       <h3 class="sechead">Koi topic khojo</h3>
       <input class="search" id="search" type="search" placeholder="Topic khojo… jaise: Piaget, sandhi, percentage">
       <div id="searchResults"></div>
@@ -437,10 +568,159 @@ nav button.on{background:var(--ink);color:var(--bg)}
     </div>
   </section>
 
+
+  <!-- PURANE PAPER -->
+  <section id="sec-papers">
+    <h2>Purane Paper — 2021 ke teeno PRT paper</h2>
+    <p class="sub">Tumhara <b>PRT Special Educator</b> paper <b>17 October 2021</b> ko 3 shift mein hua tha (Post Code 32/21). Teeno paper neeche hain, answer key ke saath. Pehle paper solve karo, jawab baad mein milao — tabhi asli marks pata chalenge.</p>
+    <div class="infinity-note"><b>Sahi tareeka:</b> neeche wala 2 ghante ka timer chalao, phir paper kholo. Ek sawal par 36 second se zyada atko to chhod kar aage badho. Paper khatm ho tab answer key dekho aur neeche marks nikalo.</div>
+
+    <h3 class="sechead">Do alag option — jo chahiye wo chuno</h3>
+    <div class="optgrid">
+      <button class="optcard quiz" id="optPaperQuiz">
+        <b>Paper Quiz lagao</b>
+        <span>App mein hi pura paper, bilkul exam pattern par — timer, −0.25 negative marking aur aakhir mein result. Jawab beech mein nahi dikhega.</span>
+        <span class="go">Paper Quiz shuru karo ›</span>
+      </button>
+      <button class="optcard pdf" id="optSubjPdf">
+        <b>Subject-wise paper PDF</b>
+        <span>Subject chuno, jaise notes mein chunte ho — phir us subject ke paper jawab ke saath PDF mein dekho.</span>
+        <span class="go">Subject chuno ›</span>
+      </button>
+    </div>
+
+    <div class="timer-card">
+      <div class="clock" id="paperClock">2:00:00</div>
+      <p id="paperClockNote">Paper ke liye pura samay — 2 ghante, 200 sawal</p>
+      <div class="timer-btns">
+        <button class="go" id="paperStartBtn">Timer chalao</button>
+        <button id="paperPauseBtn">Roko</button>
+        <button id="paperResetBtn">Phir se 2 ghante</button>
+      </div>
+    </div>
+
+    <h3 class="sechead">PRT Special Educator — tumhara paper (3 paper)</h3>
+    <div class="papergrid">
+      <div class="papercard">
+        <span class="shift">SHIFT 1</span>
+        <h3>17 October 2021</h3>
+        <div class="meta">200 sawal · 2 ghante · +1 / −0.25</div>
+        <p>Is PDF mein <b>154 sawal</b> saaf padhne wale hain, har sawal ke neeche sahi jawab bhi hai. Figure wale kuch sawal isme chhute hue hain.</p>
+        <a class="paperbtn" href="https://exambharo.com/dsssb-other-posts/previous-year-papers/dsssb-other-posts-2021-special-educator-17-oct-shift-1/dsssb-other-posts-2021-special-educator-17-oct-shift-1-questions.pdf" target="_blank" rel="noopener">Paper kholo — Shift 1 (PDF)</a>
+      </div>
+      <div class="papercard">
+        <span class="shift">SHIFT 2</span>
+        <h3>17 October 2021</h3>
+        <div class="meta">200 sawal · 2 ghante · +1 / −0.25</div>
+        <p>Ye <b>pura official paper</b> hai — Hindi aur English dono mein, <b>pure 200 sawal</b> aur answer key ke saath. Sabse pehle yahi wala karo.</p>
+        <a class="paperbtn" href="https://quicksarkari.com/wp-content/uploads/dsssb-pdf/dsssb-special-educator-primary-17-october-2021-shift-2-question-paper.pdf" target="_blank" rel="noopener">Pura paper kholo — Shift 2 (PDF)</a>
+        <a class="paperbtn" href="https://exambharo.com/dsssb-other-posts/previous-year-papers/dsssb-other-posts-2021-special-educator-17-oct-shift-2/dsssb-other-posts-2021-special-educator-17-oct-shift-2-questions.pdf" target="_blank" rel="noopener">Halka PDF — 139 sawal, jawab saath</a>
+      </div>
+      <div class="papercard">
+        <span class="shift">SHIFT 3</span>
+        <h3>17 October 2021</h3>
+        <div class="meta">200 sawal · 2 ghante · +1 / −0.25</div>
+        <p>Is PDF mein <b>143 sawal</b> saaf padhne wale hain, har sawal ke neeche sahi jawab bhi hai. Figure wale kuch sawal isme chhute hue hain.</p>
+        <a class="paperbtn" href="https://exambharo.com/dsssb-other-posts/previous-year-papers/dsssb-other-posts-2021-special-educator-17-oct-shift-3/dsssb-other-posts-2021-special-educator-17-oct-shift-3-questions.pdf" target="_blank" rel="noopener">Paper kholo — Shift 3 (PDF)</a>
+      </div>
+    </div>
+    <h3 class="sechead" id="subjPdfHead">Subject-wise paper — jawab ke saath PDF</h3>
+    <p class="given-note">Jaise notes mein subject chunte ho, waise hi yahan <b>subject par click karo</b>. Us subject ke hisse wale teeno 2021 paper khulenge — har PDF mein <b>sahi jawab saath mein</b> hai.</p>
+    <div class="subjgrid" id="paperSubjGrid"></div>
+    <div id="paperSubjDetail"></div>
+
+    <div class="tip">
+      <h3>2018 wala paper kyon nahi hai?</h3>
+      <ul>
+        <li><b>22 July 2018</b> ko bhi PRT Special Educator (Post Code 15/17) ka paper hua tha.</li>
+        <li>Uska saaf, pura PDF online nahi mila — isliye galat ya aadha paper yahan nahi dala. DSSSB ki usi paper ki <a href="https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/notice_1517_1_2.pdf" target="_blank" rel="noopener">official answer-key notice</a> yahan se khol sakte ho.</li>
+        <li>2021 ke teeno paper hi tumhare exam ke sabse kareeb hain, pehle inhi ko achhe se karo.</li>
+      </ul>
+    </div>
+
+    <h3 class="sechead">Extra practice — TGT Special Education Teacher</h3>
+    <p class="given-note">Ye tumhara PRT paper <b>nahi</b> hai, ye bade bachcho (TGT) ka paper hai. Lekin iske Part B ke sawal Special Education se hi aate hain, isliye extra practice ke liye kaam ke hain. Pehle upar wale 3 PRT paper karo, samay bache tab ye karo. Jahan button par <b>“List mein kholo”</b> likha hai, wahan paper ki list khulegi — usme apni date ke saamne wala <b>Download PDF</b> dabana.</p>
+    <div id="tgtList"></div>
+
+    <h3 class="sechead">Paper solve karke marks nikalo</h3>
+    <div class="calc">
+      <div class="calc-grid">
+        <label>Sahi jawab kitne?
+          <input id="calcRight" type="number" inputmode="numeric" min="0" max="200" placeholder="Jaise: 120">
+        </label>
+        <label>Galat jawab kitne?
+          <input id="calcWrong" type="number" inputmode="numeric" min="0" max="200" placeholder="Jaise: 40">
+        </label>
+      </div>
+      <div class="calc-result" id="calcResult">Sahi aur galat ki sankhya likho, marks yahi dikh jayenge. Galat jawab par <b>−0.25</b> kat-ta hai.</div>
+    </div>
+
+    <div class="tip">
+      <h3>Paper karne ke baad ye karo</h3>
+      <ul>
+        <li>Jo sawal galat hue, unke topic ek copy mein likh lo — wahi tumhari kamzori hai.</li>
+        <li>Us topic ka chapter app ke Home mein khol kar phir se padho.</li>
+        <li>Part B (Special Education) ke marks alag se gino — 100 mein se kitne aaye, wahi sabse important hai.</li>
+        <li>Teeno paper ek hi din mat karo. Ek paper, phir galtiyon ki padhai, phir dusra paper.</li>
+      </ul>
+    </div>
+    <p class="src-note">Paper DSSSB ke official purane paper hain. PDF khulne ke liye internet lagega. Saare paper ek jagah dekhne ke liye: <a href="https://www.adda247.com/teaching-jobs-exam/dsssb-special-educator-previous-year-question-papers/" target="_blank" rel="noopener">Adda247 — Special Educator purane paper</a> · <a href="https://quicksarkari.com/dsssb-mock-test/" target="_blank" rel="noopener">Quick Sarkari — DSSSB mock test</a></p>
+  </section>
+
+  <!-- PAPER QUIZ (alag option) -->
+  <section id="sec-paperquiz">
+    <button class="backbtn" id="pqBackBtn">← Paper wale hisse par wapas</button>
+    <h2>Paper Quiz — pura paper app mein</h2>
+    <p class="sub">Ye aam Quiz se alag hai: yahan <b>pura paper ek saath</b> lagta hai, bilkul exam pattern par — aadhe sawal Part B (Special Education) ke, baaki har subject ke barabar. Timer chalega, galat jawab par <b>−0.25</b> katega, aur sahi jawab <b>sirf aakhir mein result</b> mein dikhenge. Sawal app ke notes wale sawalon se bante hain; asli 2021 ke paper PDF Paper wale hisse mein hain.</p>
+
+    <div id="pqSetup">
+      <div class="pq-choices">
+        <button class="pqchoice on" id="pqLen50">
+          <b>Chhota paper — 50 sawal</b>
+          <span>30 minute · Special Education 25, baaki 5 subject ke 5-5 sawal · kul 50 marks</span>
+        </button>
+        <button class="pqchoice" id="pqLen100">
+          <b>Bada paper — 100 sawal</b>
+          <span>60 minute · Special Education 50, baaki 5 subject ke 10-10 sawal · kul 100 marks</span>
+        </button>
+      </div>
+      <button class="pq-start" id="pqStartBtn">Paper Quiz shuru karo →</button>
+      <div class="tip">
+        <h3>Paper ke niyam</h3>
+        <ul>
+          <li>Ek sawal par <b>36 second</b> se zyada mat atko — chhodo, aage badho, baad mein wapas aa sakte ho.</li>
+          <li>Jawab badal bhi sakte ho, submit karne tak. Pakka na ho to sawal chhodna behtar hai, galat par −0.25 katega.</li>
+          <li>Samay khatm hote hi paper apne aap submit ho jayega.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="pqPlay" style="display:none">
+      <div class="pq-top">
+        <span id="pqProgress">Sawal 1 / 50</span>
+        <span class="pq-clock" id="pqClock">30:00</span>
+      </div>
+      <div class="pqbar"><i id="pqBarFill" style="width:0%"></i></div>
+      <div class="qcard">
+        <div class="qmeta"><span id="pqSubject"></span><span id="pqAnswered">0 jawab diye</span></div>
+        <p class="qtext" id="pqText"></p>
+        <div class="opts" id="pqOpts"></div>
+      </div>
+      <div class="pqnav">
+        <button id="pqPrevBtn">← Pichhla sawal</button>
+        <button class="nextq" id="pqNextBtn">Agla sawal →</button>
+      </div>
+      <button class="pq-submit" id="pqSubmitBtn">Paper submit karo</button>
+      <div class="pq-warn" id="pqWarn"></div>
+    </div>
+
+    <div id="pqResult" style="display:none"></div>
+  </section>
+
   <!-- PLAN -->
   <section id="sec-plan">
-    <h2>15 din ka pura plan — date ke saath</h2>
-    <p class="sub">Plan <b>21 December 2026 se 4 January 2027</b> tak ka hai, exam <b>5 January</b> ko hai. Jo din ho gaye, unpar <b>“Ho gaya”</b> likha hai aur unke notes app mein daal diye hain. Aaj ke din par laal nishan hai — wahi se aage badho. Roz ka chhota schedule: notes 30 minute, MCQ 15 minute, purana revision 15 minute. Baaki samay khana, aaram, bahar jana aur phone ke liye rakho.</p>
+    <h2>25 din ka pura plan — date ke saath</h2>
+    <p class="sub">Plan <b>21 December 2026 se 14 January 2027</b> tak ka hai, exam <b>15 January 2027 (Shukravaar)</b> ko hai. Jo din ho gaye, unpar <b>“Ho gaya”</b> likha hai aur unke notes app mein daal diye hain. Aaj ke din par laal nishan hai — wahi se aage badho. Roz ka chhota schedule: notes 30 minute, MCQ 15 minute, purana revision 15 minute. Baaki samay khana, aaram, bahar jana aur phone ke liye rakho.</p>
     <div id="planList"></div>
   </section>
 
@@ -479,6 +759,9 @@ nav button.on{background:var(--ink);color:var(--bg)}
     <button data-sec="quiz">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
       Quiz</button>
+    <button data-sec="papers">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      Paper</button>
     <button data-sec="plan">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
       Plan</button>
@@ -2583,12 +2866,62 @@ var DAILY = {
  "Piaget-Vygotsky-Pavlov-Skinner, 21 divyangta, 40% benchmark, 4% aur 5% reservation pakka karo.",
  "Mix quiz ke 50 sawal do.",
  "Kamzor topic ki list banao, kal sirf wahi dohrana hai."]},
-"2027-01-04":{t:"Din 15 — Halki revision + exam strategy",s:"mix",p:[
+"2027-01-04":{t:"Din 15 — Full revision, dusra round shuru",s:"mix",p:[
+ "Pehla round poora ho gaya. Aaj saare subject ke one-liner upar-upar se dohrao.",
+ "Kamzor topic ki list phir se dekho — agle 10 din wahi pakke karne hain.",
+ "Mix quiz ke 50 sawal do, galtiyon ko copy mein likho.",
+ "Kal se purane paper timer ke saath shuru honge — 2 ghante, bilkul exam ki tarah."]},
+"2027-01-05":{t:"Din 16 — Purana paper: 2021 Shift 1",s:"spl",p:[
+ "Paper wale hisse mein 2021 ka Shift 1 paper kholo, 2 ghante ka timer lagao.",
+ "Bilkul exam ki tarah do — ek sawal par 36 second se zyada mat ruko.",
+ "Paper ke baad answer key se marks gino, galat sawal copy mein likho.",
+ "Galtiyon wale topic kal padhne hain, aaj bas list banao."]},
+"2027-01-06":{t:"Din 17 — Galtiyon ki padhai + Part B",s:"spl",p:[
+ "Kal ke paper ki galtiyon wale chapter app mein khol kar padho.",
+ "Part B ke kamzor topic — divyangta ke prakar aur kanoon wale saal phir dohrao.",
+ "Special Education quiz ke 40 sawal do.",
+ "Jo ab bhi galat ho, use one-liner bana kar copy mein likh lo."]},
+"2027-01-07":{t:"Din 18 — Purana paper: 2021 Shift 2",s:"spl",p:[
+ "Aaj Shift 2 ka paper, 2 ghante timer ke saath.",
+ "Pehle Part B ke asaan sawal, phir Hindi-English, phir Reasoning-Maths, GK aakhir mein.",
+ "Pakka na ho to jawab mat do — galat par −0.25 katega.",
+ "Marks gino aur Shift 1 se compare karo — sudhaar dikhna chahiye."]},
+"2027-01-08":{t:"Din 19 — Hindi + English dusra round",s:"hin",p:[
+ "Hindi: sandhi, samas, muhavare aur vaakya shuddhi phir se dohrao.",
+ "English: tense ke signal shabd, preposition jodiyan, synonym-antonym.",
+ "Hindi quiz 30 aur English quiz 30 sawal do.",
+ "Paper mein jo Hindi-English galat hue the, wo khaas dekho."]},
+"2027-01-09":{t:"Din 20 — Purana paper: 2021 Shift 3",s:"spl",p:[
+ "Aaj Shift 3 ka paper — teeno paper poore ho jayenge.",
+ "2 ghante timer, 36 second per sawal wala niyam rakho.",
+ "Marks gino. Teeno paper ke marks ek saath dekho — kamzor subject saaf dikhega.",
+ "Kal Maths-Reasoning ka dusra round hai."]},
+"2027-01-10":{t:"Din 21 — Maths + Reasoning dusra round",s:"mat",p:[
+ "Maths formula copy ek baar poori padho — pratishat, anupaat, laabh-haani, byaj.",
+ "Reasoning: series, coding (EJOTY), blood relation, direction ke nakse.",
+ "Maths quiz 40 aur Reasoning quiz 40 sawal do.",
+ "Samay par dhyaan do — sahi ke saath tez bhi hona hai."]},
+"2027-01-11":{t:"Din 22 — GK dusra round + one-liner",s:"gk",p:[
+ "Samvidhan: Mool Adhikar 12–35, Mool Kartavya 51A, Delhi GK ke main point.",
+ "Saare subject ke one-liner ek baar upar-upar se dohrao.",
+ "GK quiz ke 40 sawal do.",
+ "Saal aur number wali jodiyan khaas pakki karo."]},
+"2027-01-12":{t:"Din 23 — Full mock test",s:"mix",p:[
+ "Aaj poora mock: Mix quiz ke 100 sawal ek baithak mein, samay dekh kar.",
+ "Bilkul exam wala mahaul — phone side mein, beech mein uthna nahi.",
+ "Galat sawalon ke chapter wahi khol kar padh lo.",
+ "Ye aakhri badi practice hai, iske baad sirf halki revision."]},
+"2027-01-13":{t:"Din 24 — Sirf kamzor topic",s:"mix",p:[
+ "Naya kuch nahi. Sirf apni kamzor topic wali list dohrao.",
+ "Din 1–7 notes ke one-liner aur jhatpat dohraav padho.",
+ "Mix quiz ke 30 sawal halke se do.",
+ "Kal halki revision hai, parso exam — aaj zyada bojh mat lo."]},
+"2027-01-14":{t:"Din 25 — Halki revision + exam strategy",s:"mix",p:[
  "Naya kuch mat padho. Sirf kamzor topic aur one-liner dohrao.",
  "200 sawal, 120 minute — ek sawal par 36 second. Atko to chhodo, aage badho.",
  "Galat jawab par −0.25 katega, isliye pakka na ho to jawab mat do.",
  "Admit card, ID aur pen bag mein rakh lo. Jaldi so jao — neend poori hogi to dimaag tez chalega."]},
-"2027-01-05":{t:"Aaj exam hai — all the best, Vikash!",s:"spl",p:[
+"2027-01-15":{t:"Aaj exam hai — all the best, Vikash!",s:"spl",p:[
  "Ghabrana mat. Jo padha hai wahi aayega.",
  "Ek sawal par 36 second se zyada mat ruko.",
  "Pakka na ho to jawab mat do — galat par −0.25 katega.",
@@ -2616,7 +2949,7 @@ function todayPlan(){
 
 /* ---------- Countdown ---------- */
 (function(){
-  var exam=new Date(2027,0,5), now=new Date();
+  var exam=new Date(2027,0,15), now=new Date();
   now.setHours(0,0,0,0);
   var days=Math.round((exam-now)/86400000);
   var el=document.getElementById("daysLeft"), lab=document.getElementById("daysLabel");
@@ -2636,7 +2969,8 @@ function showSection(name){
   document.querySelectorAll("main section").forEach(function(sec){
     sec.classList.toggle("on", sec.id==="sec-"+name);
   });
-  navBtns.forEach(function(b){ b.classList.toggle("on", b.getAttribute("data-sec")===name); });
+  var navName = name==="paperquiz" ? "papers" : name;
+  navBtns.forEach(function(b){ b.classList.toggle("on", b.getAttribute("data-sec")===navName); });
   var sec=document.getElementById("sec-"+name);
   window.scrollTo(0, Math.max(0, sec.offsetTop-8));
 }
@@ -2830,8 +3164,8 @@ function openTodayGiven(){
   });
 })();
 
-/* ---------- 15 din ka plan: 21 Dec 2026 - 4 Jan 2027, exam 5 Jan ---------- */
-var PLAN15=[
+/* ---------- 25 din ka plan: 21 Dec 2026 - 14 Jan 2027, exam 15 Jan ---------- */
+var PLAN25=[
  {date:"2026-12-21",t:"Samaveshi Shiksha, CWSN aur IEP",d:"Inclusive education ka arth aur siddhant, CWSN ka matlab, IEP ke charan. Notes diye gaye the — app mein daal diye hain, MCQ jawab sahit.",given:1},
  {date:"2026-12-22",t:"Divyangta ke prakar",d:"VI, HI, ID, LD, ASD, ADHD aur CP ki pehchan aur visheshtaen. Notes diye gaye the — app mein daal diye hain.",given:2},
  {date:"2026-12-23",t:"Bal Vikas",d:"Piaget, Vygotsky aur Kohlberg ke siddhant, vanshanukram aur paryavaran. Notes diye gaye the — app mein daal diye hain.",given:3},
@@ -2846,7 +3180,17 @@ var PLAN15=[
  {date:"2027-01-01",t:"GK",d:"Samvidhan, Delhi GK, mahatvapurna tithiyan aur vyavastha ke main point. GK chapter padho, phir GK quiz ke 40 sawal.",subject:"gk",btn:"GK ke chapter kholo"},
  {date:"2027-01-02",t:"Mixed practice — Part B",d:"Naya topic nahi. Din 1–7 notes ke MCQ jawab dhak kar dobara hal karo, phir Mix quiz ke 100 sawal ek baithak mein, samay dekh kar.",quiz:"spl",btn:"Special Education quiz do"},
  {date:"2027-01-03",t:"Full revision — one-liner",d:"Saare topic ke one-liner facts dohrao, khaas karke saal, number aur jodiyan. Mix quiz ke 50 sawal. Kamzor topic ki list banao.",quiz:"mix",btn:"Mix quiz do"},
- {date:"2027-01-04",t:"Halki revision + exam strategy",d:"Sirf kamzor topic dohrao. 200 sawal, 120 minute, galat par −0.25 — pakka na ho to jawab mat do. Admit card aur ID bag mein rakho, jaldi so jao.",quiz:"mix",btn:"Mix quiz do"}
+ {date:"2027-01-04",t:"Full revision — dusra round shuru",d:"Pehla round poora. Saare subject ke one-liner dohrao, kamzor topic ki list pakki karo, Mix quiz ke 50 sawal. Kal se purane paper timer ke saath.",quiz:"mix",btn:"Mix quiz do"},
+ {date:"2027-01-05",t:"Purana paper — 2021 Shift 1",d:"Paper wale hisse mein Shift 1 kholo, 2 ghante ka timer lagao, bilkul exam ki tarah do. Baad mein answer key se marks gino aur galtiyan copy mein likho.",papers:1,btn:"Purane paper kholo"},
+ {date:"2027-01-06",t:"Galtiyon ki padhai + Part B",d:"Shift 1 ki galtiyon wale chapter padho. Part B ke kamzor topic aur kanoon wale saal dohrao, phir Special Education quiz ke 40 sawal.",quiz:"spl",btn:"Special Education quiz do"},
+ {date:"2027-01-07",t:"Purana paper — 2021 Shift 2",d:"Shift 2 ka paper 2 ghante timer ke saath. Pehle Part B ke asaan sawal, GK aakhir mein. Marks gino aur Shift 1 se compare karo.",papers:1,btn:"Purane paper kholo"},
+ {date:"2027-01-08",t:"Hindi + English dusra round",d:"Sandhi, samas, muhavare, tense, preposition jodiyan phir dohrao. Hindi quiz 30 aur English quiz 30 sawal.",subject:"hin",btn:"Hindi ke chapter kholo"},
+ {date:"2027-01-09",t:"Purana paper — 2021 Shift 3",d:"Shift 3 ka paper — teeno paper poore. 36 second per sawal wala niyam rakho, marks gino, kamzor subject pehchano.",papers:1,btn:"Purane paper kholo"},
+ {date:"2027-01-10",t:"Maths + Reasoning dusra round",d:"Formula copy poori padho, series-coding-blood relation dohrao. Maths quiz 40 aur Reasoning quiz 40 sawal, samay dekh kar.",subject:"mat",btn:"Maths ke chapter kholo"},
+ {date:"2027-01-11",t:"GK dusra round + one-liner",d:"Samvidhan aur Delhi GK ke main point, saare subject ke one-liner. GK quiz ke 40 sawal, saal-number wali jodiyan pakki karo.",subject:"gk",btn:"GK ke chapter kholo"},
+ {date:"2027-01-12",t:"Full mock test",d:"Mix quiz ke 100 sawal ek baithak mein, samay dekh kar, bilkul exam wala mahaul. Galat sawalon ke chapter wahi padh lo.",quiz:"mix",btn:"Mix quiz do"},
+ {date:"2027-01-13",t:"Sirf kamzor topic",d:"Naya kuch nahi. Kamzor topic wali list aur Din 1–7 ke jhatpat dohraav padho. Mix quiz ke 30 sawal halke se.",quiz:"mix",btn:"Mix quiz do"},
+ {date:"2027-01-14",t:"Halki revision + exam strategy",d:"Sirf kamzor topic dohrao. 200 sawal, 120 minute, galat par −0.25 — pakka na ho to jawab mat do. Admit card aur ID bag mein rakho, jaldi so jao.",quiz:"mix",btn:"Mix quiz do"}
 ];
 var WEEKDAYS=["Ravivaar","Somvaar","Mangalvaar","Budhvaar","Guruvaar","Shukravaar","Shanivaar"];
 function parseDateKey(key){
@@ -2856,7 +3200,7 @@ function parseDateKey(key){
 (function(){
   var today=new Date(); today.setHours(0,0,0,0);
   var box=document.getElementById("planList");
-  PLAN15.forEach(function(plan,i){
+  PLAN25.forEach(function(plan,i){
     var d=parseDateKey(plan.date);
     var diff=Math.round((d-today)/86400000);
     var badge, cls="day";
@@ -2873,6 +3217,9 @@ function parseDateKey(key){
     if(plan.given){
       btn.textContent="Din "+(i+1)+" ke notes kholo";
       (function(idx){ btn.addEventListener("click",function(){ openGiven(idx); }); })(plan.given);
+    } else if(plan.papers){
+      btn.textContent=plan.btn;
+      btn.addEventListener("click",function(){ showSection("papers"); });
     } else if(plan.subject){
       btn.textContent=plan.btn;
       (function(id){ btn.addEventListener("click",function(){
@@ -2887,7 +3234,7 @@ function parseDateKey(key){
     card.appendChild(btn);
     box.appendChild(card);
   });
-  var exam=parseDateKey("2027-01-05");
+  var exam=parseDateKey("2027-01-15");
   var examDiff=Math.round((exam-today)/86400000);
   var examCard=document.createElement("div");
   examCard.className="day examday"+(examDiff===0?" is-today":"");
@@ -2895,7 +3242,7 @@ function parseDateKey(key){
     +(examDiff===0?"<span class='badge todayb'>Aaj exam hai</span>"
       : examDiff>0?"<span class='badge soon'>"+examDiff+" din baad</span>"
       :"<span class='badge done'>Ho gaya ✓</span>")+"</h3>"
-    +"<p class='plan-date'>5 January 2027 · "+WEEKDAYS[exam.getDay()]+"</p>"
+    +"<p class='plan-date'>15 January 2027 · "+WEEKDAYS[exam.getDay()]+"</p>"
     +"<p>200 sawal, 200 marks, 2 ghante. Pehle asaan sawal, pakka na ho to jawab mat do — galat par −0.25 katega. All the best, Vikash!</p>";
   box.appendChild(examCard);
   var tip=document.createElement("div");
@@ -3006,6 +3353,328 @@ function answer(i,btn){
   document.getElementById("scWrong").textContent=score.wrong;
   document.getElementById("scAcc").textContent=Math.round(score.right/score.total*100)+"%";
 }
+
+/* ---------- Purane paper: TGT list, timer, marks ---------- */
+(function(){
+  var adda="https://www.adda247.com/teaching-jobs-exam/dsssb-special-educator-previous-year-question-papers/";
+  var tgt=[
+    ["18 October 2021 · Shift 3","TGT Special Educator",adda,"List mein kholo"],
+    ["14 July 2024 · Shift 1","TGT Special Education Teacher","https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/06/17125116/DSSSB-Special-Education-Teacher-Official-Paper-Held-On_-14-Jul-2024-Shift-1.pdf","Paper kholo"],
+    ["24 June 2025 · Shift 3","TGT Special Education Teacher",adda,"List mein kholo"],
+    ["26 June 2025 · Shift 3","TGT Special Education Teacher",adda,"List mein kholo"],
+    ["29 June 2025 · Shift 1","TGT Special Education Teacher",adda,"List mein kholo"],
+    ["29 June 2025 · Shift 3","TGT Special Education Teacher",adda,"List mein kholo"],
+    ["14 March 2026","TGT Special Education Teacher",adda,"List mein kholo"]
+  ];
+  var box=document.getElementById("tgtList");
+  tgt.forEach(function(t){
+    var d=document.createElement("div");
+    d.className="paperrow";
+    d.innerHTML="<span class='pt'><b>"+t[0]+"</b><span>"+t[1]+" · 200 sawal · 2 ghante</span></span>"
+      +"<a href='"+t[2]+"' target='_blank' rel='noopener'>"+t[3]+"</a>";
+    box.appendChild(d);
+  });
+
+  var homeBtn=document.getElementById("homePapersBtn");
+  if(homeBtn) homeBtn.addEventListener("click",function(){ showSection("papers"); });
+
+  var left=7200, paperTimer=null;
+  var clock=document.getElementById("paperClock"), note=document.getElementById("paperClockNote");
+  function draw(){
+    var h=Math.floor(left/3600), m=Math.floor(left%3600/60), sec=left%60;
+    clock.textContent=h+":"+(m<10?"0":"")+m+":"+(sec<10?"0":"")+sec;
+  }
+  function stop(){ if(paperTimer){ clearInterval(paperTimer); paperTimer=null; } }
+  document.getElementById("paperStartBtn").addEventListener("click",function(){
+    if(paperTimer) return;
+    if(left<=0) left=7200;
+    note.textContent="Timer chal raha hai — paper solve karo, jawab mat dekho";
+    paperTimer=setInterval(function(){
+      left--; draw();
+      if(left===1800) note.textContent="30 minute bache hain — bache hue sawal pehle karo";
+      if(left===600) note.textContent="Sirf 10 minute bache hain";
+      if(left<=0){ stop(); note.textContent="Samay khatm! Ab answer key se milao aur neeche marks nikalo"; }
+    },1000);
+  });
+  document.getElementById("paperPauseBtn").addEventListener("click",function(){
+    stop(); note.textContent="Timer ruka hai — phir chalane ke liye “Timer chalao” dabao";
+  });
+  document.getElementById("paperResetBtn").addEventListener("click",function(){
+    stop(); left=7200; draw();
+    note.textContent="Paper ke liye pura samay — 2 ghante, 200 sawal";
+  });
+  draw();
+
+  var rIn=document.getElementById("calcRight"), wIn=document.getElementById("calcWrong"),
+      out=document.getElementById("calcResult");
+  function calc(){
+    var r=parseInt(rIn.value,10), w=parseInt(wIn.value,10);
+    if(isNaN(r)&&isNaN(w)){ out.innerHTML="Sahi aur galat ki sankhya likho, marks yahi dikh jayenge. Galat jawab par <b>−0.25</b> kat-ta hai."; return; }
+    if(isNaN(r)) r=0; if(isNaN(w)) w=0;
+    r=Math.max(0,Math.min(200,r)); w=Math.max(0,Math.min(200,w));
+    var marks=r-w*0.25, attempted=r+w, leftQ=200-attempted;
+    var acc=attempted?Math.round(r/attempted*100):0;
+    var msg = marks>=140 ? "Bahut badhiya! Yahi raftaar exam tak rakho."
+      : marks>=110 ? "Achha hai. Galat wale topic padh lo, marks aur badhenge."
+      : marks>=80 ? "Theek hai, par aur mehnat chahiye. Pehle Part B majboot karo."
+      : "Ghabrao mat. Notes phir se padho, phir dusra paper karo — marks badhenge.";
+    out.innerHTML="Tumhare marks: <b>"+marks+"</b> / 200<br>"
+      +"Kul sawal diye: "+attempted+" · Chhode: "+(leftQ<0?0:leftQ)
+      +" · Sahi: "+acc+"%<br>"+msg;
+  }
+  rIn.addEventListener("input",calc);
+  wIn.addEventListener("input",calc);
+})();
+
+/* ---------- Paper ke do alag option: Paper Quiz + Subject-wise PDF ---------- */
+function escHtml(t){
+  return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+function openPaperQuiz(){ showSection("paperquiz"); }
+function openSubjPdf(){
+  showSection("papers");
+  setTimeout(function(){
+    var el=document.getElementById("subjPdfHead");
+    window.scrollTo(0, Math.max(0, el.offsetTop-8));
+  }, 60);
+}
+
+/* Subject-wise paper PDF — jawab ke saath (wahi 2021 wale paper) */
+var PAPER_PDFS=[
+ {shift:"SHIFT 1", date:"17 October 2021",
+  desc:"154 sawal saaf padhne wale, har sawal ke neeche sahi jawab hai.",
+  links:[["Jawab ke saath PDF kholo — Shift 1","https://exambharo.com/dsssb-other-posts/previous-year-papers/dsssb-other-posts-2021-special-educator-17-oct-shift-1/dsssb-other-posts-2021-special-educator-17-oct-shift-1-questions.pdf"]]},
+ {shift:"SHIFT 2", date:"17 October 2021",
+  desc:"Pura official paper — pure 200 sawal, Hindi aur English dono mein, answer key ke saath. Sabse pehle yahi karo.",
+  links:[["Pura paper, jawab ke saath — Shift 2","https://quicksarkari.com/wp-content/uploads/dsssb-pdf/dsssb-special-educator-primary-17-october-2021-shift-2-question-paper.pdf"],
+         ["Halka PDF — 139 sawal, jawab saath","https://exambharo.com/dsssb-other-posts/previous-year-papers/dsssb-other-posts-2021-special-educator-17-oct-shift-2/dsssb-other-posts-2021-special-educator-17-oct-shift-2-questions.pdf"]]},
+ {shift:"SHIFT 3", date:"17 October 2021",
+  desc:"143 sawal saaf padhne wale, har sawal ke neeche sahi jawab hai.",
+  links:[["Jawab ke saath PDF kholo — Shift 3","https://exambharo.com/dsssb-other-posts/previous-year-papers/dsssb-other-posts-2021-special-educator-17-oct-shift-3/dsssb-other-posts-2021-special-educator-17-oct-shift-3-questions.pdf"]]}
+];
+function paperSubjectNote(id){
+  if(id==="spl") return "Paper ka <b>Part B</b> tumhara subject hai — <b>100 sawal, 100 marks</b>, paper ke dusre hisse mein. PDF mein Part B wale sawal khaas dhyaan se dekho, har sawal ke neeche sahi jawab hai.";
+  var name=subj(id).name;
+  return "Paper ke <b>Part A</b> mein <b>"+name+" ke 20 sawal, 20 marks</b> hain. PDF khol kar "+name+" wale sawal dekho — har sawal ke neeche sahi jawab bhi hai, isliye pehle khud socho, phir jawab milao.";
+}
+function openPaperSubject(id){
+  var s=subj(id);
+  var grid=document.getElementById("paperSubjGrid");
+  var box=document.getElementById("paperSubjDetail");
+  grid.classList.add("hide");
+  var html="<button class='backbtn' id='paperSubjBack'>← Saare subject</button>"
+    +"<div class='banner' style='background:linear-gradient(135deg,"+s.color+","+s.color+"cc)'>"
+    +"<span class='wm'>"+s.hi+"</span><h3>"+s.name+" — paper PDF</h3>"
+    +"<div class='hi-name'>"+s.hi+" · "+s.marks+"</div>"
+    +"<p>"+paperSubjectNote(id)+"</p></div>";
+  PAPER_PDFS.forEach(function(paper){
+    html+="<div class='papercard' style='margin-bottom:12px'>"
+      +"<span class='shift'>"+paper.shift+"</span>"
+      +"<h3>"+paper.date+" · "+s.name+"</h3>"
+      +"<div class='meta'>200 sawal · 2 ghante · +1 / −0.25 · jawab saath mein</div>"
+      +"<p>"+paper.desc+"</p>";
+    paper.links.forEach(function(l){
+      html+="<a class='paperbtn' href='"+l[1]+"' target='_blank' rel='noopener'>"+l[0]+"</a>";
+    });
+    html+="</div>";
+  });
+  html+="<button class='bigquiz' id='paperSubjQuizBtn'>Is subject ka quiz do</button>";
+  box.innerHTML=html;
+  box.classList.add("on");
+  document.getElementById("paperSubjBack").addEventListener("click",function(){
+    box.classList.remove("on"); box.innerHTML=""; grid.classList.remove("hide");
+    var el=document.getElementById("subjPdfHead");
+    window.scrollTo(0, Math.max(0, el.offsetTop-8));
+  });
+  document.getElementById("paperSubjQuizBtn").addEventListener("click",function(){
+    setQuizSubject(id); showSection("quiz");
+  });
+  var head=document.getElementById("subjPdfHead");
+  window.scrollTo(0, Math.max(0, head.offsetTop-8));
+}
+(function(){
+  var grid=document.getElementById("paperSubjGrid");
+  SUBJECTS.forEach(function(s){
+    var b=document.createElement("button");
+    b.className="subjcard";
+    b.style.background="linear-gradient(145deg,"+s.color+","+s.color+"d9)";
+    b.innerHTML="<span class='wm'>"+s.hi+"</span><span class='icon'>"+ICONS[s.id]+"</span><b>"+s.name+"</b><span class='hi-name'>"+s.hi+"</span>"
+      +"<span>"+s.marks+" · 2021 ke 3 paper</span>"
+      +"<span class='go'>Jawab ke saath PDF dekho ›</span>";
+    b.addEventListener("click",function(){ openPaperSubject(s.id); });
+    grid.appendChild(b);
+  });
+  document.getElementById("optPaperQuiz").addEventListener("click",openPaperQuiz);
+  document.getElementById("optSubjPdf").addEventListener("click",openSubjPdf);
+  document.getElementById("homePaperQuizBtn").addEventListener("click",openPaperQuiz);
+  document.getElementById("homeSubjPdfBtn").addEventListener("click",openSubjPdf);
+  document.getElementById("pqBackBtn").addEventListener("click",function(){ showSection("papers"); });
+})();
+
+/* ---------- Paper Quiz engine: pura paper, timer, negative marking ---------- */
+var pqLen=50, pqQs=[], pqAns=[], pqIdx=0, pqLeft=0, pqTimer=null, pqWarned=false;
+function pqBankPick(subjectId,count){
+  var pool=BANK.filter(function(q){ return q.s===subjectId; }).slice();
+  shuffle(pool);
+  return pool.slice(0,count).map(function(q){
+    var order=shuffle([0,1,2,3]);
+    return {s:q.s,q:q.q,o:order.map(function(i){return q.o[i];}),a:order.indexOf(q.a),e:q.e};
+  });
+}
+function pqBuild(len){
+  var per=len/10; /* 50 -> 5, 100 -> 10; Part B iska 5 guna */
+  var qs=[];
+  qs=qs.concat(pqBankPick("spl",per*5));
+  qs=qs.concat(pqBankPick("hin",per));
+  qs=qs.concat(pqBankPick("eng",per));
+  var i;
+  for(i=0;i<per;i++) qs.push(mathsGen());
+  var reaBank=pqBankPick("rea",Math.min(per,5));
+  qs=qs.concat(reaBank);
+  for(i=reaBank.length;i<per;i++) qs.push(reasoningGen());
+  qs=qs.concat(pqBankPick("gk",per));
+  /* Exam jaisa kram: pehle Part A ke subject, aakhir mein Part B bada hissa nahi —
+     sawal mile-jule rakho taaki asli paper jaisa lage, par subject ka naam dikhega */
+  return shuffle(qs);
+}
+function pqClockText(){
+  var m=Math.floor(pqLeft/60), sec=pqLeft%60;
+  return m+":"+(sec<10?"0":"")+sec;
+}
+function pqDrawClock(){
+  var el=document.getElementById("pqClock");
+  el.textContent=pqClockText();
+  el.classList.toggle("low", pqLeft<=120);
+}
+function pqAnsweredCount(){
+  return pqAns.filter(function(a){ return a!==null; }).length;
+}
+function pqRender(){
+  var q=pqQs[pqIdx];
+  document.getElementById("pqProgress").textContent="Sawal "+(pqIdx+1)+" / "+pqQs.length;
+  document.getElementById("pqBarFill").style.width=Math.round(pqAnsweredCount()/pqQs.length*100)+"%";
+  document.getElementById("pqSubject").textContent=subj(q.s).name+" · "+subj(q.s).marks;
+  document.getElementById("pqAnswered").textContent=pqAnsweredCount()+" jawab diye";
+  document.getElementById("pqText").textContent=q.q;
+  var box=document.getElementById("pqOpts");
+  box.innerHTML="";
+  var letters=["A","B","C","D"];
+  q.o.forEach(function(opt,i){
+    var b=document.createElement("button");
+    b.className="opt"+(pqAns[pqIdx]===i?" picked":"");
+    b.innerHTML="<span class='ltr'>"+letters[i]+"</span>"+escHtml(opt);
+    b.addEventListener("click",function(){
+      pqAns[pqIdx]=(pqAns[pqIdx]===i?null:i);
+      pqWarned=false;
+      document.getElementById("pqWarn").className="pq-warn";
+      pqRender();
+    });
+    box.appendChild(b);
+  });
+  document.getElementById("pqPrevBtn").disabled=pqIdx===0;
+  document.getElementById("pqNextBtn").textContent=
+    pqIdx===pqQs.length-1 ? "Ye aakhri sawal hai" : "Agla sawal →";
+  document.getElementById("pqNextBtn").disabled=pqIdx===pqQs.length-1;
+}
+function pqStart(){
+  pqQs=pqBuild(pqLen);
+  pqAns=pqQs.map(function(){ return null; });
+  pqIdx=0; pqWarned=false;
+  pqLeft=pqLen===50?1800:3600;
+  document.getElementById("pqSetup").style.display="none";
+  document.getElementById("pqResult").style.display="none";
+  document.getElementById("pqPlay").style.display="block";
+  document.getElementById("pqWarn").className="pq-warn";
+  pqDrawClock(); pqRender();
+  clearInterval(pqTimer);
+  pqTimer=setInterval(function(){
+    pqLeft--; pqDrawClock();
+    if(pqLeft<=0){ clearInterval(pqTimer); pqSubmit(true); }
+  },1000);
+  window.scrollTo(0,0);
+}
+function pqSubmit(auto){
+  var left=pqQs.length-pqAnsweredCount();
+  if(!auto && left>0 && !pqWarned){
+    pqWarned=true;
+    var w=document.getElementById("pqWarn");
+    w.innerHTML="<b>"+left+" sawal</b> bina jawab ke hain. Chhode hue sawal par marks nahi kat-te. Agar phir bhi submit karna hai to <b>Paper submit karo</b> ek baar aur dabao, warna sawal poore karo.";
+    w.className="pq-warn on";
+    return;
+  }
+  clearInterval(pqTimer);
+  var right=0, wrong=0, skip=0, perSubj={};
+  SUBJECTS.forEach(function(s){ perSubj[s.id]={right:0,wrong:0,skip:0,total:0}; });
+  pqQs.forEach(function(q,i){
+    var st=perSubj[q.s]; st.total++;
+    if(pqAns[i]===null){ skip++; st.skip++; }
+    else if(pqAns[i]===q.a){ right++; st.right++; }
+    else{ wrong++; st.wrong++; }
+  });
+  var marks=right-wrong*0.25;
+  var pct=pqQs.length?Math.round(marks/pqQs.length*100):0;
+  var msg = pct>=70 ? "Bahut badhiya! Yahi raftaar exam tak rakho."
+    : pct>=55 ? "Achha hai. Neeche galat wale sawal padh lo, marks aur badhenge."
+    : pct>=40 ? "Theek hai, par aur mehnat chahiye. Pehle Part B majboot karo."
+    : "Ghabrao mat. Neeche har sawal ka sahi jawab hai — padho, phir dusra paper lagao.";
+  var html="<div class='result-big'><span>Tumhare marks"+(auto?" (samay khatm, paper apne aap submit hua)":"")+"</span>"
+    +"<b>"+marks+" / "+pqQs.length+"</b>"
+    +"<span>Sahi "+right+" · Galat "+wrong+" (−"+(wrong*0.25)+") · Chhode "+skip+"</span>"
+    +"<p style='margin:10px 0 0;font-size:15.5px'>"+msg+"</p></div>";
+  html+="<h3 class='sechead'>Subject-wise marks</h3><table>"
+    +"<tr><th>Subject</th><th>Sahi</th><th>Galat</th><th>Marks</th></tr>";
+  SUBJECTS.forEach(function(s){
+    var st=perSubj[s.id];
+    if(!st.total) return;
+    html+="<tr"+(s.id==="spl"?" class='partb'":"")+"><td>"+s.name+"</td><td>"+st.right+" / "+st.total+"</td><td>"+st.wrong+"</td><td>"+(st.right-st.wrong*0.25)+"</td></tr>";
+  });
+  html+="<tr><td>Kul</td><td>"+right+" / "+pqQs.length+"</td><td>"+wrong+"</td><td>"+marks+"</td></tr></table>";
+  html+="<button class='pq-start' id='pqAgainBtn' style='margin-top:16px'>Naya Paper Quiz lagao →</button>"
+    +"<button class='bigquiz' id='pqPdfBtn'>Subject-wise paper PDF dekho — jawab ke saath</button>";
+  html+="<h3 class='sechead'>Har sawal ka sahi jawab</h3>";
+  var letters=["A","B","C","D"];
+  pqQs.forEach(function(q,i){
+    var tag, cls;
+    if(pqAns[i]===null){ tag="Chhoda"; cls="skip"; }
+    else if(pqAns[i]===q.a){ tag="Sahi ✓"; cls="ok"; }
+    else{ tag="Galat ✗"; cls="no"; }
+    html+="<div class='review-item'><span class='tag "+cls+"'>"+tag+"</span>"
+      +"<p class='rq'>"+(i+1)+". "+escHtml(q.q)+"</p>"
+      +"<p>"+subj(q.s).name+"</p>"
+      +(pqAns[i]===null?"":"<p>Tumhara jawab: <b>"+letters[pqAns[i]]+". "+escHtml(q.o[pqAns[i]])+"</b></p>")
+      +"<p>Sahi jawab: <b>"+letters[q.a]+". "+escHtml(q.o[q.a])+"</b></p>"
+      +"<p>"+escHtml(q.e)+"</p></div>";
+  });
+  var box=document.getElementById("pqResult");
+  box.innerHTML=html;
+  document.getElementById("pqPlay").style.display="none";
+  box.style.display="block";
+  document.getElementById("pqAgainBtn").addEventListener("click",function(){
+    box.style.display="none";
+    document.getElementById("pqSetup").style.display="block";
+    window.scrollTo(0,0);
+  });
+  document.getElementById("pqPdfBtn").addEventListener("click",openSubjPdf);
+  window.scrollTo(0,0);
+}
+(function(){
+  var b50=document.getElementById("pqLen50"), b100=document.getElementById("pqLen100");
+  b50.addEventListener("click",function(){
+    pqLen=50; b50.classList.add("on"); b100.classList.remove("on");
+  });
+  b100.addEventListener("click",function(){
+    pqLen=100; b100.classList.add("on"); b50.classList.remove("on");
+  });
+  document.getElementById("pqStartBtn").addEventListener("click",pqStart);
+  document.getElementById("pqPrevBtn").addEventListener("click",function(){
+    if(pqIdx>0){ pqIdx--; pqRender(); }
+  });
+  document.getElementById("pqNextBtn").addEventListener("click",function(){
+    if(pqIdx<pqQs.length-1){ pqIdx++; pqRender(); }
+  });
+  document.getElementById("pqSubmitBtn").addEventListener("click",function(){ pqSubmit(false); });
+})();
+
 </script>
 </body>
 </html>
