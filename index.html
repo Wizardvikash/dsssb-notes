@@ -285,6 +285,8 @@ h2{font-size:26px;margin:4px 0 6px;font-weight:800;line-height:1.2;
 .nextbtn{display:none;width:100%;margin-top:16px;background:var(--ink);color:var(--bg);
   border:none;border-radius:14px;padding:15px;font-size:17px;font-weight:700}
 .nextbtn.on{display:block}
+.nextbtn{scroll-margin-bottom:128px}
+.opt,.chip,.nextbtn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 @media (min-width:760px){.opts{grid-template-columns:1fr 1fr}.scorebar{gap:12px}}
 
 /* ---- Plan: timeline ---- */
@@ -4202,7 +4204,7 @@ var usedBank={};
 })();
 function setQuizSubject(id){
   quizSubject=id;
-  document.querySelectorAll("#क़ुइज़चिप्स .chip").forEach(function(c){
+  document.querySelectorAll("#quizChips .chip").forEach(function(c){
     c.classList.toggle("on", c.getAttribute("data-qsub")===id);
   });
   nextQuestion();
@@ -4259,24 +4261,27 @@ function startTimer(){
   },1000);
 }
 function answer(i,btn){
-  if(answered) return;
+  if(answered || !current) return;
   answered=true;
   clearInterval(timerId);
   score.total++;
-  var opts=document.querySelectorAll("#क़ोप्त्स .opt");
+  var opts=document.querySelectorAll("#qOpts .opt");
   opts.forEach(function(o){ o.disabled=true; });
-  opts[current.a].classList.add("right");
+  if(opts[current.a]) opts[current.a].classList.add("right");
   var verdict;
   if(i===current.a){ score.right++; verdict="सही जवाब! "; }
-  else{ score.wrong++; btn.classList.add("wrong"); verdict="ग़लत. सही जवाब ऊपर हरे रंग में है. "; }
+  else{ score.wrong++; if(btn) btn.classList.add("wrong"); verdict="ग़लत. सही जवाब ऊपर हरे रंग में है. "; }
   var ex=document.getElementById("qExplain");
   ex.textContent=verdict+current.e;
   ex.className="explain on";
-  document.getElementById("nextBtn").className="nextbtn on";
+  var nb=document.getElementById("nextBtn");
+  nb.className="nextbtn on";
   document.getElementById("scTotal").textContent=score.total;
   document.getElementById("scRight").textContent=score.right;
   document.getElementById("scWrong").textContent=score.wrong;
   document.getElementById("scAcc").textContent=Math.round(score.right/score.total*100)+"%";
+  /* वजह और "अगला सवाल" बटन नीचे वाले नेव के पीछे न छिपें — ज़रूरत हो तो उतना ही खिसकाओ */
+  if(nb.scrollIntoView) nb.scrollIntoView({block:"nearest"});
 }
 
 /* ---------- Purane paper: TGT list, timer, marks ---------- */
