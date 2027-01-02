@@ -607,20 +607,27 @@ nav button.on{ background:rgba(11,110,79,.13); color:var(--teal); }
 .install-steps p{ margin:10px 0 0; color:var(--muted); font-size:14.5px;
   line-height:1.55; font-weight:600; }
 </style>
-<style>/* PREMIUM RANG-ROOP v3 */
+<style>/* PREMIUM RANG-ROOP v4 */
 :root{--bg:#eef0ff;--card:#ffffff;--ink:#1e1b4b;--muted:#5b5f7a;--line:#ddd6fe;--teal:#7c3aed;--amber:#f59e0b}
-body{background:radial-gradient(600px 300px at 10% 0%,rgba(236,72,153,.25),transparent),radial-gradient(600px 300px at 90% 10%,rgba(20,184,166,.25),transparent),linear-gradient(180deg,#eef0ff,#fdf4ff)}
-.appbar,header{background:linear-gradient(90deg,#312e81,#7c3aed,#ec4899)!important;color:#fff!important}
-.ticket{border:none!important;border-radius:22px!important;box-shadow:0 12px 30px rgba(124,58,237,.25)!important}
+body{background:radial-gradient(600px 300px at 10% 0%,rgba(236,72,153,.28),transparent),radial-gradient(600px 300px at 90% 10%,rgba(20,184,166,.28),transparent),linear-gradient(180deg,#eef0ff,#fdf4ff)!important}
+header.appbar{background:linear-gradient(90deg,#312e81,#7c3aed,#ec4899)!important;color:#fff!important;box-shadow:0 4px 20px rgba(124,58,237,.45)!important}
+.countpill{background:linear-gradient(90deg,#f59e0b,#f97316,#ec4899)!important;color:#fff!important;box-shadow:0 4px 14px rgba(249,115,22,.5)}
+.installcard{border:3px solid transparent!important;border-radius:24px!important;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,#312e81,#7c3aed,#ec4899,#f59e0b) border-box!important;box-shadow:0 12px 30px rgba(124,58,237,.25)!important}
+.ticket{border:none!important;border-radius:22px!important;box-shadow:0 12px 30px rgba(124,58,237,.25)!important;overflow:hidden}
 .ticket-stub{background:linear-gradient(160deg,#f59e0b,#f97316,#ec4899)!important;color:#fff!important}
-.quickcard{border:none!important;border-radius:20px!important;color:#fff!important;box-shadow:0 10px 24px rgba(30,27,75,.25)!important;position:relative;overflow:hidden}
-.quickcard::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%)}
-.q-notes{background:linear-gradient(140deg,#059669,#14b8a6)!important}.q-roz{background:linear-gradient(140deg,#e11d48,#f97316)!important}
-.q-quiz{background:linear-gradient(140deg,#2563eb,#7c3aed,#ec4899)!important}.q-paper{background:linear-gradient(140deg,#b45309,#f59e0b,#ec4899)!important}
+.ticket-stub::before,.ticket-stub::after{background:#f3e8ff!important}
+.quickcard{border:none!important;border-radius:20px!important;color:#fff!important;box-shadow:0 10px 24px rgba(30,27,75,.28)!important;position:relative;overflow:hidden}
+.quickcard::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);pointer-events:none}
+.q-notes{background:linear-gradient(140deg,#059669,#14b8a6)!important}
+.q-daily,.q-roz{background:linear-gradient(140deg,#e11d48,#f97316)!important}
+.q-quiz{background:linear-gradient(140deg,#2563eb,#7c3aed,#ec4899)!important}
+.q-paper{background:linear-gradient(140deg,#b45309,#f59e0b,#ec4899)!important}
 .quickcard *{color:#fff!important;position:relative;z-index:1}
+.startbtn{background:linear-gradient(90deg,#312e81,#7c3aed,#ec4899)!important;color:#fff!important;border:none!important;box-shadow:0 8px 20px rgba(124,58,237,.4)!important}
 .chip.on{background:linear-gradient(90deg,#2563eb,#7c3aed,#14b8a6)!important;color:#fff!important;border-color:transparent!important}
 button:active{transform:scale(.97)}
-.bottomnav,.dock{backdrop-filter:blur(14px);background:rgba(255,255,255,.85)!important}
+nav[aria-label]{backdrop-filter:blur(14px);background:rgba(255,255,255,.88)!important;border-top:2px solid #ddd6fe!important}
+nav[aria-label] button.on{background:linear-gradient(90deg,#312e81,#7c3aed,#ec4899)!important;color:#fff!important;border-radius:16px}
 </style>
 </head>
 <body>
