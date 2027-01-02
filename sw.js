@@ -1,5 +1,5 @@
 // DSSSB Notes PWA service worker
-const CACHE = "dsssb-notes-v2";
+const CACHE = "dsssb-notes-v3";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (event) => {
